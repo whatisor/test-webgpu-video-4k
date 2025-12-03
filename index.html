@@ -132,8 +132,8 @@ async function main() {
     ],
   });
 
-  const requestVideoFrame = video.requestVideFrameCallback
-    ? video.requestVideFrameCallback.bind(video)
+  const requestVideoFrame = video.requestVideoFrameCallback
+    ? video.requestVideoFrameCallback.bind(video)
     : (cb) => requestAnimationFrame(cb);
 
   function updateVideo() {
